@@ -1,0 +1,26 @@
+1. Mi az a repository (repo) Gitben?  B
+2. Mit csinál a git clone parancs? B
+3. Mire való a git commit? B
+4. Mit jelent a staging area? B
+5. Melyik paranccsal adsz hozzá egy konkrét fájlt a staging area-hoz? B
+6. Mit csinál a git push? B
+7. Mit csinál a git pull? B
+8. Mi az a branch? B
+9. Melyik parancs listázza a branch-eket? C
+10. Mit csinál a git checkout? B
+11. Mi az a merge? B
+12. Mit csinál a git diff? B
+13. Mi az a conflict (konfliktus)? B
+14. Hogyan hozol létre új branch-et és azonnal át is váltasz rá? B
+15. Hogyan nevezel át egy branch-et?  B
+16. Mit csinál a git fetch? B
+17. Mi az a working directory? B
+18. Mit csinál a git rm? B
+19. Hogyan nézed meg a commit előzményeket rövid formában? D (de csak git shortlog)
+20. Melyik paranccsal tudsz egy adott commitra visszalépni ideiglenesen? B
+21. Mit csinál a git stash drop? B
+22. Mi az a cherry-pick Gitben? B
+23. Mi a különbség a git merge és a git rebase között? B
+24. Mit csinál a git stash? B
+25. Mi a különbség a Git és a GitHub között? B
+26. Mire való a master (main) branch és a fejlesztési branchek? B
